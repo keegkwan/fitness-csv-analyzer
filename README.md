@@ -18,6 +18,8 @@ make
 ./fitness-csv-analyzer
 ```
 
+For a larger synthetic example from the original project, copy `examples/FitbitData.full.csv` to `FitbitData.csv` in place of the small demo file.
+
 ## Test
 
 ```sh
